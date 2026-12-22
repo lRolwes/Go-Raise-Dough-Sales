@@ -20,6 +20,7 @@ export const DEAL_STAGES = ["Qualification & Discovery", "Meeting set", "Demo / 
 export const CATEGORIES = [
   "Veterans",
   "Fraternal",
+  "Knights of Columbus",
   "Catholic parish",
   "Catholic school",
   "Catholic ministry",
